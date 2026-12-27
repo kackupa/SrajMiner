@@ -1,5 +1,11 @@
 # Ore Frontier
 
+The public game is archived. Cloudflare Pages and GitHub Pages publish only a static notice.
+Local development and the game build remain available through `npm run dev` and
+`npm run build:game`. The archive page never reads or changes saved games.
+To reopen the hosted game, review the online service configuration and revert the
+archive change before publishing. Verify both Pages origins and local save loading.
+
 An experimental, standalone Unity ship boarding prototype lives in [`unity-ship-assault/`](unity-ship-assault/README.md). It is a short original combat scenario in the same universe and does not alter this browser game's campaign or saves. Unity playtesting remains pending because the editor is unavailable in the current environment.
 
 An original browser mining game built with TypeScript, Phaser 3 and Vite. Your mothership lands with a mining rig but no jump fuel, no camp and no credits. Mine to build an operation, connect to the market, upgrade your rig and fuel travel to other planets.
